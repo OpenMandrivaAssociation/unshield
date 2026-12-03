@@ -1,4 +1,4 @@
-%define major 0
+%define major 1
 %define libname		%mklibname %{name} %{major}
 %define develname	%mklibname %{name} -d
 
@@ -25,6 +25,7 @@ See http://synce.sourceforge.net/ for more information.
 %package -n	%{libname}
 Summary:	A library to extract InstallShield cabinet files
 Group:          System/Libraries
+Obsoletes:	%{mklibname %{name} 0}
 
 %description -n	%{libname}
 Cabinet (.CAB) files are a form of archive, which is used by
@@ -71,3 +72,4 @@ See http://synce.sourceforge.net/ for more information.
 %{_includedir}/*
 %{_libdir}/*.so
 %{_libdir}/pkgconfig/*.pc
+%{_libdir}/cmake/unshield
