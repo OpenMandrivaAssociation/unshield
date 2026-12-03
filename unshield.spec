@@ -12,6 +12,7 @@ URL:		https://synce.sourceforge.net/
 Source0:	https://github.com/twogood/unshield/archive/%{version}.tar.gz
 BuildRequires:	zlib-devel
 BuildRequires:	cmake
+BuildRequires:	make
 BuildRequires:	pkgconfig(openssl)
 
 %description
